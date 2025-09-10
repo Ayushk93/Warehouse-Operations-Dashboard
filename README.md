@@ -3,6 +3,9 @@
 	<p><strong>Next-generation Warehouse-as-a-Service front-end prototype</strong><br/>Real-time shipments monitoring built with Next.js (App Router), React-Bootstrap & Chart.js.</p>
 </div>
 
+<img width="1470" height="806" alt="image" src="https://github.com/user-attachments/assets/eb842268-6cfd-4a1d-a5cd-df4fd8a3ff1e" />
+
+
 ## ✨ Features
 
 - Mock authentication (login issues a hard‑coded JWT stored in localStorage + cookie).
@@ -87,12 +90,3 @@ Defined once in `types/shipments.ts` (`STATUS_COLORS`) ensuring stable colors:
 - WebSocket backend adapter (replace timer mutation).
 - Add Vitest/RTL tests for hook + table sorting/filter logic.
 - Add dark mode + theming (custom Bootstrap build or CSS variables).
-
-## ⚠️ Prototype Notes
-This code is a functional prototype, not production hardened (no SSR auth sealing, no rate limiting, no backend persistence). Treat as a scaffold for further integration with Cloud Run APIs and Identity Platform.
-
-## 📝 License
-Prototype – adjust or add a license file as needed.
-
----
-Happy building! Contributions and enhancements welcome.
